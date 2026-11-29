@@ -11,8 +11,8 @@ class Solution {
     private long power(long b, int exp, long mod) {
         long res = 1;
 
-        while (exp > 0) {
-            if (exp % 2 == 1) {
+        while(exp > 0){
+            if(exp % 2 == 1){
                 res = (res * b) % mod;
             }
 
