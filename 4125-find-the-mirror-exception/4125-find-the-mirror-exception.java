@@ -2,7 +2,6 @@ class Solution {
     public int findMirrorException(int[] nums) {
         int n = nums.length;
         Set<Integer> set = new HashSet<>();
-
         for(int num : nums){
             set.add(num);
         }
@@ -12,7 +11,7 @@ class Solution {
                 return num;
             }
         }
-        
+
         return -1;
     }
 
