@@ -19,7 +19,6 @@ class Cashier {
     public double getBill(int[] product, int[] amount) {
 
         count++;
-
         double bill = 0;
 
         for(int i = 0; i < product.length; i++) {
