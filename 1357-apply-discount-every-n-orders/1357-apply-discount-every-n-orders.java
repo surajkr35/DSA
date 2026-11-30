@@ -7,6 +7,7 @@ class Cashier {
     Map<Integer, Integer> map = new HashMap<>();
 
     public Cashier(int n, int discount, int[] products, int[] prices) {
+        
         this.n = n;
         this.discount = discount;
 
@@ -16,6 +17,7 @@ class Cashier {
     }
 
     public double getBill(int[] product, int[] amount) {
+
         count++;
         double bill = 0;
 
