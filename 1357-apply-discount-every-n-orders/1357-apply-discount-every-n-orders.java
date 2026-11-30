@@ -17,7 +17,6 @@ class Cashier {
     }
 
     public double getBill(int[] product, int[] amount) {
-        
         count++;
         double bill = 0;
 
