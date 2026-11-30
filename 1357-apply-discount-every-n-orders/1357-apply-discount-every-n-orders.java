@@ -7,7 +7,6 @@ class Cashier {
     Map<Integer, Integer> map = new HashMap<>();
 
     public Cashier(int n, int discount, int[] products, int[] prices) {
-
         this.n = n;
         this.discount = discount;
 
