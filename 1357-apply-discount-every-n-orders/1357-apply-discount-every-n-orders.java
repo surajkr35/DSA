@@ -1,5 +1,4 @@
 class Cashier {
-
     int n;
     int discount;
     int count = 0;
