@@ -1663,4 +1663,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/surajkr35/DSA/tree/master/1201-ugly-number-iii) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/surajkr35/DSA/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
