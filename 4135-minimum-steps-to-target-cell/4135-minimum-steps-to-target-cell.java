@@ -69,7 +69,6 @@ class Solution {
                 q.add(new int[] {ni, nj});
             }
         }
-
         return -1;
     }
 }
