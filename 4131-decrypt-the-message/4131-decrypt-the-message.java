@@ -24,6 +24,7 @@ class Solution {
                 sb.append(" ");
             }
         }
+        
         return sb.toString();
     }
 }
