@@ -1187,6 +1187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/surajkr35/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/surajkr35/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/surajkr35/DSA/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/surajkr35/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/surajkr35/DSA/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/surajkr35/DSA/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/surajkr35/DSA/tree/master/0230-kth-smallest-element-in-a-bst) |
@@ -1241,6 +1242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/surajkr35/DSA/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/surajkr35/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/surajkr35/DSA/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/surajkr35/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/surajkr35/DSA/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/surajkr35/DSA/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/surajkr35/DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -1658,6 +1660,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/surajkr35/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/surajkr35/DSA/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/surajkr35/DSA/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/surajkr35/DSA/tree/master/0841-keys-and-rooms) |
@@ -1688,5 +1691,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Topological Sort
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/surajkr35/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/surajkr35/DSA/tree/master/0210-course-schedule-ii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/surajkr35/DSA/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
