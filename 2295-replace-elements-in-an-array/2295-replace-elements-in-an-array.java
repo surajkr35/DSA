@@ -17,7 +17,6 @@ class Solution {
             map.remove(prev);
             map.put(upd, idx);
         }
-
         return nums;
     }
 }
