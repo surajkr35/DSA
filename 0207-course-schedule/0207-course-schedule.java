@@ -24,7 +24,6 @@ class Solution {
         }
 
         return true;
-
     }
 
     private boolean helper(List<Integer>[] graph, int node, int[] vis){
