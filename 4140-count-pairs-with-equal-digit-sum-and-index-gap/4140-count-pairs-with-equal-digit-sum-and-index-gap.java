@@ -6,7 +6,6 @@ class Solution {
         Map<Integer, Integer> map = new HashMap<>();
 
         for(int j = d; j < n; j++) {
-
             int sum = digSum(nums[j - d]);
             map.put(sum, map.getOrDefault(sum, 0) + 1);
 
