@@ -1,20 +1,14 @@
 class Solution {
     public String replaceDigits(String s) {
         int n = s.length();
-        StringBuilder sb = new StringBuilder();
+        char[] arr = s.toCharArray();
 
-        for(int i = 0; i < n; i++){
-            char ch = s.charAt(i);
+        for(int i = 1; i < n; i+=2){
+            int shift = arr[i] - '0';
 
-            if(i % 2 == 0){
-                sb.append(ch);
-            }
-
-            else {
-                sb.append((char) (s.charAt(i - 1) + (ch - '0')));
-            }
+            arr[i] = (char) (arr[i - 1] + shift);
         }
 
-        return sb.toString();
+        return new String(arr);
     }
 }
