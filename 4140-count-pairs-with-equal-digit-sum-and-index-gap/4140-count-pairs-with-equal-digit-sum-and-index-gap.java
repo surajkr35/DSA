@@ -11,7 +11,6 @@ class Solution {
             map.put(sum, map.getOrDefault(sum, 0) + 1);
 
             int curr = digSum(nums[j]);
-
             ans += map.getOrDefault(curr, 0);
         }
 
