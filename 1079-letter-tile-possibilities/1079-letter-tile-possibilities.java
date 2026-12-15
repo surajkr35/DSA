@@ -1,19 +1,19 @@
 class Solution {
-    int count = 0;
-
     public int numTilePossibilities(String tiles) {
+        int ans = 0;
         int[] freq = new int[26];
 
         for(char ch : tiles.toCharArray()){
             freq[ch - 'A']++;
         }
 
-        helper(freq);
+        ans = helper(freq);
 
-        return count;
+        return ans;
     }
 
-    private void helper(int[] freq){
+    private int helper(int[] freq){
+        int count = 0;
         for(int i = 0; i < 26; i++){
             if(freq[i] == 0){
                 continue;
@@ -22,9 +22,10 @@ class Solution {
             count++;
             freq[i]--;
 
-            helper(freq);
+            count += helper(freq);
 
             freq[i]++;
         }
+        return count;
     }
 }
