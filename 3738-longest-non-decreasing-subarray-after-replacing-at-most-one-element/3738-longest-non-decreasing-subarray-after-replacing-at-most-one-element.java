@@ -18,7 +18,7 @@ class Solution {
             ans = Math.max(ans, Math.min(n, len + 1));
 
             if(i > 0 && (prev == 1 || len == 1 || nums[i - 2] <= nums[i] 
-                || nums[i - 1] <= nums[i + 1])) {
+                || nums[i - 1] <= nums[i + 1])){
 
                 ans = Math.max(ans, prev + len);
             }
