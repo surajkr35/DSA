@@ -14,6 +14,7 @@ class Solution {
                 ans += (double) max / min;
             }
         }
+        
         return ans;
     }
 }
