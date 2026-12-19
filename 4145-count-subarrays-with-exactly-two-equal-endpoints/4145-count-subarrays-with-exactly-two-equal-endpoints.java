@@ -13,7 +13,6 @@ class Solution {
             map.put(nums[i], cnt + 1);
         }
 
-
         return ans;
     }
 }
