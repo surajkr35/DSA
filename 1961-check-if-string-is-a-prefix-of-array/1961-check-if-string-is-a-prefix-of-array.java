@@ -1,42 +1,21 @@
 class Solution {
     public boolean isPrefixString(String s, String[] words) {
-        int idx = 0;
+        int i = 0;
 
         for(String word : words){
-            if (!s.startsWith(word, idx)) {
-                return false;
+            for(int j = 0; j < word.length(); j++){
+                if(i >= s.length() || s.charAt(i) != word.charAt(j)){
+                    return false;
+                }
+
+                i++;
             }
 
-            idx += word.length();
-
-            if (idx == s.length()) {
+            if(i == s.length()){
                 return true;
             }
         }
-        
+
         return false;
     }
 }
-
-
-// class Solution {
-//     public boolean isPrefixString(String s, String[] words) {
-//         int i = 0;
-
-//         for(String word : words){
-//             for(int j = 0; j < word.length(); j++){
-//                 if(i >= s.length() || s.charAt(i) != word.charAt(j)){
-//                     return false;
-//                 }
-
-//                 i++;
-//             }
-
-//             if(i == s.length()){
-//                 return true;
-//             }
-//         }
-
-//         return false;
-//     }
-// }
