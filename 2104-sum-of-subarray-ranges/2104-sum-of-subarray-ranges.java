@@ -11,7 +11,7 @@ class Solution {
                 max = Math.max(max, nums[j]);
                 min = Math.min(min, nums[j]);
 
-                ans += (max - min);
+                ans += max - min;
             }
         }
 
