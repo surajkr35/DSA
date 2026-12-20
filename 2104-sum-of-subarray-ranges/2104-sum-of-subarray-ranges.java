@@ -14,6 +14,7 @@ class Solution {
                 ans += max - min;
             }
         }
+        
         return ans;
     }
 }
