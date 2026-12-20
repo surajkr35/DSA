@@ -14,6 +14,7 @@ class Solution {
 
             ans += count;
         }
+        
         return ans;
     }
 }
