@@ -14,8 +14,8 @@ class Solution {
                 count++;
             }
         }
+
         int d = count - k;
-        
         if(d <= 0){
             return 0;
         }
