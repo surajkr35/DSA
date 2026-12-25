@@ -22,7 +22,6 @@ class Solution {
         if(presses == 2){
             return 7;
         }
-        
         return 8;
     }
 }
