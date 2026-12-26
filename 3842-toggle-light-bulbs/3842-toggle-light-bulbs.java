@@ -3,7 +3,8 @@ class Solution {
         List<Integer> ans = new ArrayList<>();
         boolean[] check = new boolean[101];
 
-        for(int bulb : bulbs){
+        for(int i = 0; i < bulbs.size(); i++){
+            int bulb = bulbs.get(i);
             check[bulb] = !check[bulb];
         }
 
